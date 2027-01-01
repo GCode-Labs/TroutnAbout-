@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Trout ’n About">
+<meta name="theme-color" content="#0f4258">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="stylesheet" href="styles.css">
+<title>Trout ’n About</title>
+</head>
+<body>
+<div id="splash" aria-label="Trout ’n About is loading">
+  <div class="stage">
+    <img class="scene" src="scene.jpg" alt="">
+    <img class="fish" src="fish.png" alt="">
+    <div class="front"></div>
+    <div class="spray"></div>
+    <img class="logo" src="logo.jpg" alt="Trout ’n About">
+  </div>
+  <p id="hello">Tight lines…</p>
+</div>
+<header><img src="icon-180.png" alt=""><h1 id="title">Trout ’n About</h1></header>
+<main id="view"></main>
+<nav aria-label="Main">
+  <button data-go="list"><i>📖</i>Log</button>
+  <button data-go="stats"><i>📊</i>Stats</button>
+  <button data-go="form" class="cast" aria-label="Add a catch"><i>＋</i>Add</button>
+  <button data-go="admin"><i>🗺️</i>Admin</button>
+  <button data-go="profile"><i>👤</i>Profile</button>
+</nav>
+<div id="loader" class="off" role="status" aria-live="polite">
+<svg viewBox="0 0 160 130" width="190" aria-hidden="true">
+<path class="rod" d="M8 118 Q40 40 104 16"/><path class="line" d="M104 16 Q128 30 124 78"/>
+<g class="bob"><circle cx="124" cy="82" r="7" fill="#e0924a"/><path d="M117 82a7 7 0 0 0 14 0z" fill="#fff"/></g>
+<ellipse class="ripple" cx="124" cy="90" rx="14" ry="4"/><ellipse class="ripple r2" cx="124" cy="90" rx="14" ry="4"/>
+<g class="swim"><path d="M62 106q12-11 27 0q-15 11-27 0zM62 106l-9-7v14z"/><circle cx="82" cy="104" r="1.6" fill="#0d2a38"/></g>
+</svg>
+<div id="loadmsg"></div>
+</div>
+<div id="sheet" hidden><form class="panel"><h3></h3><p></p><input autocomplete="off"><div class="two"><button type="button" class="alt">Cancel</button><button>OK</button></div></form></div>
+<div id="toast" role="status"></div>
+<script src="app.js"></script>
+</body>
+</html>
